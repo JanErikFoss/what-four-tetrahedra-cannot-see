@@ -2,6 +2,8 @@
 
 This repository accompanies Jan Erik Sola Foss’s preprint *What Four Tetrahedra Cannot See: Hidden Coherence in a Quantum Four-Simplex*.
 
+[Read the preprint (PDF)](what_four_tetrahedra_cannot_see.pdf)
+
 `verify_simplex.jl` reproduces the exact marginal ranks in Table 3 and checks that the two basis coherences at spin 1 vanish when any one of the five tetrahedra is traced out. The script uses exact integer and rational arithmetic and requires only Julia’s standard library. It was verified with Julia 1.12.3.
 
 ```sh
